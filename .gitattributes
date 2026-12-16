@@ -1,0 +1,24 @@
+# Git LFS rules for large ebooks (>= 50 MiB, 21 files, ~2.13 GiB)
+# All 158 papers and 55 smaller ebooks (< 50 MiB) remain in standard Git for inline web preview.
+
+ebooks/android/app-development/Android学习精要[[:space:]](高洪岩)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/app-development/Android开发应用实战详解.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/app-development/Android高级进阶.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/app-development/Makeing_Android_Accessories_with_IOIO.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/app-development/\[Android从入门到精通\].孙更新等.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/security-reverse/Android软件安全与逆向分析[[:space:]](丰生强编)[[:space:]](Z-Library).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/system-internals/Android系统级深入开发—移植与调试.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/system-internals/深入理解Android[[:space:]]卷II[[:space:]](非高清).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/system-internals/深入理解Android[[:space:]]卷III.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/system-internals/深入理解Android内核设计思想[[:space:]]上[[:space:]]第2版[[:space:]](林学森著)[[:space:]](Z-Library).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/system-internals/深入理解Android内核设计思想[[:space:]]下[[:space:]]第2版[[:space:]](Pdg2Pic,[[:space:]]林学森著)[[:space:]](Z-Library).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/android/system-internals/钟世礼-深入解析ANDROID虚拟机(带书签完整高清版).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/compilers-interpreters/编译器设计[[:space:]]第2版[[:space:]](作者：[[:space:]]\[美\][[:space:]]Keith[[:space:]]D.[[:space:]]Cooper[[:space:]]etc.)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/compilers-interpreters/计算机程序的构造和解释（JavaScript版）[[:space:]](\[美\]哈罗德·阿贝尔森,[[:space:]]\[美\]杰拉尔德·杰伊·萨斯曼,[[:space:]]\[德\]马丁·亨茨[[:space:]]etc.)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/hardware-fpga/Microcontroller[[:space:]]Exploits[[:space:]](Travis[[:space:]]Goodspeed)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).epub filter=lfs diff=lfs merge=lfs -text
+ebooks/linux-systems/BPF之巅[[:space:]]洞悉Linux系统和应用性能[[:space:]](Brendan[[:space:]]Gregg[[:space:]]孙宇聪[[:space:]]吕宏利[[:space:]]刘晓舟)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/linux-systems/深入理解Linux网络修炼底层内功,掌握高性能原理[[:space:]](张彦飞)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/malware-offense-defense/Evasive[[:space:]]Malware[[:space:]][[:space:]]A[[:space:]]Field[[:space:]]Guide[[:space:]]to[[:space:]]Detecting,[[:space:]]Analyzing,[[:space:]]and[[:space:]]Defeating[[:space:]]Advanced[[:space:]]Threats[[:space:]](Kyle[[:space:]]Cucci)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).epub filter=lfs diff=lfs merge=lfs -text
+ebooks/malware-offense-defense/Malware[[:space:]]Development[[:space:]]for[[:space:]]Ethical[[:space:]]Hackers.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/software-protection/Surreptitious-Software-软件加密与解密-Collberg.pdf filter=lfs diff=lfs merge=lfs -text
+ebooks/software-protection/代码虚拟与自动化分析[[:space:]](章立春)[[:space:]](z-library.sk,[[:space:]]1lib.sk,[[:space:]]z-lib.sk).pdf filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,15 @@
+# Excluded local project
+/droid-neoread/
+
+# Local NeoRead import scripts, logs, and history backup
+/.neoread-*
+
+# Local caches and OS metadata
+/.accelerate/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
